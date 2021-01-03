@@ -14,7 +14,7 @@ One of the key things I should note is that this application does defeat the pur
 
 As such, it is advised that you should not use this as a primary means of Steam authentication, unless you accept full responsibility of preventing unauthorised access to your computer and are definite that the tradeoff of convenience outweighs the security risk.
 
-I should also note that I do not encrypt secrets at the moment as I've personally haven't come across a need for it, which I assume will be the case for most people. I unfortunately do not know the best way to encrypt files at this current moment and an implementation of bad security is almost the same as no security. For the tiny minority that just are overly-cautious, I would recommend sticking to Steam Mobile Authenticator / encrypted Steam Desktop Authenticator / WinAuth for the time being.
+I should also note that I do not encrypt secrets at the moment as I've personally haven't come across a need for it. For those who are cautious, I would highly and greatly recommend sticking to Steam Mobile Authenticator / encrypted Steam Desktop Authenticator / WinAuth or assisting in adding a secure file encryption method that does not cheap out on security. Bad security (e.g obfuscation) is as good as no security.
 
 ## Do you ever store my password?
 
