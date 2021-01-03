@@ -18,7 +18,7 @@ I should also note that I do not encrypt secrets at the moment as I've personal
 
 ## (MacOSX) I recently installed Vapor but have received a message in which it could not be loaded because it did not come from an identified developer. What should I do?
 
-The cost of receiving certification as an identified developer for Apple devices to sign software and certify it is $99 or £79.99. As a project I've just built in my free time that I use myself, I don't look as to make anything from this and thus, the certification costing isn't sustainable for me to take on.
+The cost of receiving certification as an identified developer for Apple devices to sign software and certify it is $99 or £79.99. As a project I've just built in my free time that I use purely for myself, I don't look as to make anything from this and thus, the certification costing isn't sustainable for me to take on.
 
 If you do get an error, you can load the application by going to `System Preferences > Security & Privacy` and click `Open Anyway`. 
 
