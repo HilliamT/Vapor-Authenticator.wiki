@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 You can find any questions previously asked by other users here. This is not a conclusive list and will be constantly updated with each question that is asked.
 
 ## How did you come about Vapor?
