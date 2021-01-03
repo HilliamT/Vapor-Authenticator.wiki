@@ -14,6 +14,8 @@ One of the key things I should note is that this application does defeat the pur
 
 As such, it is advised that you should not use this as a primary means of Steam authentication, unless you accept full responsibility of preventing unauthorised access to your computer and are definite that the tradeoff of convenience outweighs the security risk.
 
+Regarding the encryption of the info / data file used by Vapor, I have not delved into this just yet.
+
 ## Where can I found my `shared_secret` / `identity_secret` / any info stored for my accounts?
 
 You can find any information used by the authenticator saved in your operating system's respective Application Support / Data folder, saved in config.json. For example, on MacOSX, this is `~/Library/Application Support/vapor-authenticator/config.json`.
