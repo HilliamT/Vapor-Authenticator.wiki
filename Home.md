@@ -1,1 +1,1 @@
-Welcome to the Vapor-Authenticator wiki!
+Please find any relevant Wiki documents related to Vapor to the side for you to read in your own time.
