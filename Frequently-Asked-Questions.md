@@ -26,6 +26,8 @@ You can find any information used by the authenticator saved in your operating s
 
 The format of the data can be seen [here](https://github.com/HilliamT/Vapor-Authenticator/blob/master/src/lib/store/types.ts).
 
+**Do make duplicates of this file from time to time. If you lose the details in this file, you may be screwed. You will need to let Steam know that you have lost your authenticator for the accounts that are using Vapor as their authenticator.**
+
 ## How does the application login to my account password-less after the first login?
 
 This is enabled for all accounts that do have some sort of 2FA process attached to the account, not necessarily Vapor. After a login is performed, an OAuth token is returned to allow you to log you back into a previous session. This token can last for quite some while (upwards of a month) before the user has to login again using their username and password, and will be saved on your disk to utilise.
