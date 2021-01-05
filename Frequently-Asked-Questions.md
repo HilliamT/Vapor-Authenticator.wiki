@@ -22,6 +22,10 @@ The cost of receiving certification as an identified developer for Apple devices
 
 If you do get an error, you can load the application by going to `System Preferences > Security & Privacy` and click `Open Anyway`. 
 
+## How can I update to the latest version of Vapor?
+
+Download the installer, delete your shortcut of the application and load the installer.
+
 ## Do you ever store my password?
 
 Unless your account is not using any authentication method (just username and password), no.
